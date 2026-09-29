@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What programming languages does the candidate know?",
+    "expected_keywords": ["Python", "JavaScript"]
+  },
+  {
+    "question": "What is the candidate's educational background?",
+    "expected_keywords": ["Bachelor", "University", "Degree"]
+  },
+  {
+    "question": "What is the candidate's favorite color?",
+    "expected_keywords": ["don't have", "not mentioned"]
+  }
+]
