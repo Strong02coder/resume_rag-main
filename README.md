@@ -74,11 +74,11 @@ Raw resume text
 
 The raw text is divided into logical resume sections such as:
 
-* Experience
-* Education
-* Skills
-* Projects
-* Certifications
+- Experience
+- Education
+- Skills
+- Projects
+- Certifications
 
 The project detects common resume headings before performing normal chunking.
 
@@ -108,8 +108,8 @@ Each section is divided into smaller overlapping pieces.
 
 The current configuration uses:
 
-* **Chunk size:** 500 characters
-* **Overlap:** 100 characters
+- **Chunk size:** 500 characters
+- **Overlap:** 100 characters
 
 The overlap prevents important information from being lost when a sentence or piece of context falls near a chunk boundary.
 
@@ -185,10 +185,10 @@ Top-k most relevant chunks
 
 The retrieved results contain:
 
-* Chunk text
-* Section name
-* Similarity/distance information
-* Other stored metadata
+- Chunk text
+- Section name
+- Similarity/distance information
+- Other stored metadata
 
 The most relevant chunks are then passed to the generation stage.
 
@@ -248,9 +248,9 @@ Provides the local embedding model used to convert both resume chunks and user q
 
 A local vector database used to store:
 
-* Embeddings
-* Text chunks
-* Section metadata
+- Embeddings
+- Text chunks
+- Section metadata
 
 It also performs the similarity search required during retrieval.
 
@@ -325,11 +325,11 @@ If the answer is **yes**, retrieval successfully found relevant information.
 
 This helps identify problems with:
 
-* Chunking
-* Section detection
-* Embeddings
-* Similarity search
-* Top-k selection
+- Chunking
+- Section detection
+- Embeddings
+- Similarity search
+- Top-k selection
 
 ### 2. Answer Hit Rate
 
@@ -425,9 +425,9 @@ eval_results.json
 
 The output reports:
 
-* Retrieval hit rate
-* Answer hit rate
-* Per-question evaluation results
+- Retrieval hit rate
+- Answer hit rate
+- Per-question evaluation results
 
 One test question is intentionally something the resume cannot answer, such as:
 
@@ -501,11 +501,11 @@ Upload your resume, click **Build / Rebuild Index**, and start asking questions.
 
 Try questions such as:
 
-* "What programming languages does this candidate know?"
-* "Summarize this candidate's most recent project."
-* "Does this person have any leadership experience?"
-* "What is their educational background?"
-* "What technologies were used in the candidate's projects?"
+- "What programming languages does this candidate know?"
+- "Summarize this candidate's most recent project."
+- "Does this person have any leadership experience?"
+- "What is their educational background?"
+- "What technologies were used in the candidate's projects?"
 
 ---
 
